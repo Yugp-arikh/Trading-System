@@ -1,0 +1,29 @@
+# QuantEdge NSE Research Platform — Dependencies
+# Install: pip install -r requirements.txt
+
+# Core scientific stack
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Data I/O
+pyarrow>=12.0.0
+pyyaml>=6.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Optional (recommended) — significant performance uplift
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Optional — SHAP feature importance
+# shap>=0.42.0
+
+# Optional — HMM regime detection
+# hmmlearn>=0.3.0
+
+# Development / Notebooks
+# jupyter>=1.0.0
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
